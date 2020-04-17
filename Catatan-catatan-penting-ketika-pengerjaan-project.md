@@ -22,3 +22,5 @@ dari data row yang di dapat untuk memvisualisasikan dalam bentuk grafik diagram.
 ![gambar 5](https://user-images.githubusercontent.com/43957374/79584842-2558a580-80f9-11ea-8eed-2ba3391efe83.png)
 
 dari hasil tabulasi data yang tampilkan dalam bentuk diagram. dapat di ketahui bahwa hasil penjualan paling banyak ada di region : central dan hasil penjualan paling sedikit ada pada region : West
+
+di bawah ini adalah hasil dari data tabulasi oleh banyaknya barang yang di jual oleh sales: 
