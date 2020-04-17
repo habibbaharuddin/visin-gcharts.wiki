@@ -17,4 +17,6 @@ tampilan dari type data json
 nah, untuk memmudahkan dalam pembuatan diagram / memvisualisasikan sebuah data maka data json perlu di konvert menjadi bentuk array []. cara untuk mengubah data json menjadi array adalah sebagai berikut 
 
 ![gambar 3](https://user-images.githubusercontent.com/43957374/79582139-90a07880-80f5-11ea-8007-006688faf5d2.png)
+ 
+dari data row yang di dapat untuk memvisualisasikan dalam bentuk grafik diagram. maka perlunya data tabulasi supaya data yang ada bisa memiliki makna untuk di tampilkan.pada data sales.json akan di tabulasi dengan cara membandingkan data yang ada dengan jumlah region yang ada. maka hasilnya aka seperti gambar berikut : 
 
