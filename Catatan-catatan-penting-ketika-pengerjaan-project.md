@@ -8,4 +8,7 @@ Setelah di jalankan Codeigniternya maka akan muncul chart yang sudah dibuat :
 
 ![gambar 1](https://user-images.githubusercontent.com/43957374/79574409-48c82400-80ea-11ea-8103-84bbb04458a5.png)
 
+langkah terpenting selanjutnya adalah type data, pada project ini di berikan sebuah data berbentuk jason ( sales.json ).
+untuk menampilkan data tersebut dengan kode igniter maka perlu menambahkan kode sebagai berikut : 
+![gambar 2](https://user-images.githubusercontent.com/43957374/79581053-16232900-80f4-11ea-89bd-df3864788e1b.png)
 
