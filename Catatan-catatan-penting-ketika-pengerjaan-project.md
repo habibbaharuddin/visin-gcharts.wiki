@@ -6,5 +6,6 @@ bawah ini merupakan proses instalasi google chart atau penambahan google chart p
 
 Setelah di jalankan Codeigniternya maka akan muncul chart yang sudah dibuat :
 
+![gambar 1](https://user-images.githubusercontent.com/43957374/79574409-48c82400-80ea-11ea-8103-84bbb04458a5.png)
 
 
