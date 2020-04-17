@@ -27,4 +27,5 @@ di bawah ini adalah hasil dari data tabulasi oleh banyaknya barang yang di jual 
 
 ![gambar 6](https://user-images.githubusercontent.com/43957374/79586643-9bf6a280-80fb-11ea-9b95-c31361fe5651.png)
 
-
+Selanjutnya adalah hasil tabulasi data sales dari banyaknya penjualan di setiap bulannya dan di bandingkan dengan tahun. dari data yang di dapat bahwa data penjualannya hanya terdapat pada tahun 2019 dan tahun 2020 maka nnti pada hasil visualisasi datanya dalam bentuk bar akan terdapat dua diagram batang dengan warna yang berbeda untuk membedakan data yang akan di tampilkan, hasil dari tabulasi datanya adalah sebagai berikut : 
+  
