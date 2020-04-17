@@ -11,4 +11,7 @@ Setelah di jalankan Codeigniternya maka akan muncul chart yang sudah dibuat :
 langkah terpenting selanjutnya adalah type data, pada project ini di berikan sebuah data berbentuk jason ( sales.json ).
 untuk menampilkan data tersebut dengan kode igniter maka perlu menambahkan kode sebagai berikut : 
 ![gambar 2](https://user-images.githubusercontent.com/43957374/79581053-16232900-80f4-11ea-89bd-df3864788e1b.png)
+tampilan dari type data json 
+![gambar 3](https://user-images.githubusercontent.com/43957374/79581661-f5a79e80-80f4-11ea-93f3-b83981295669.png)
+
 
