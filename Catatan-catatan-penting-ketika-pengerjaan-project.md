@@ -23,4 +23,8 @@ dari data row yang di dapat untuk memvisualisasikan dalam bentuk grafik diagram.
 
 dari hasil tabulasi data yang tampilkan dalam bentuk diagram. dapat di ketahui bahwa hasil penjualan paling banyak ada di region : central dan hasil penjualan paling sedikit ada pada region : West
 
-di bawah ini adalah hasil dari data tabulasi oleh banyaknya barang yang di jual oleh sales: 
+di bawah ini adalah hasil dari data tabulasi oleh banyaknya barang yang di jual oleh sales, dapat di ketahui bahwa sales yang bernama jones yang paling banyak melakukan penjualan. contoh penyajian data dengan bentuk grafik diagram batang seperti ini, sangat cocok untuk memvisualisasikan data dengan perbandingan data dalam jumlah banyak contohnya perbandingan penjualan barang yang di lakukan oleh sales. 
+
+![gambar 6](https://user-images.githubusercontent.com/43957374/79586643-9bf6a280-80fb-11ea-9b95-c31361fe5651.png)
+
+
