@@ -19,4 +19,6 @@ nah, untuk memmudahkan dalam pembuatan diagram / memvisualisasikan sebuah data m
 ![gambar 3](https://user-images.githubusercontent.com/43957374/79582139-90a07880-80f5-11ea-8007-006688faf5d2.png)
  
 dari data row yang di dapat untuk memvisualisasikan dalam bentuk grafik diagram. maka perlunya data tabulasi supaya data yang ada bisa memiliki makna untuk di tampilkan.pada data sales.json akan di tabulasi dengan cara membandingkan data yang ada dengan jumlah region yang ada. maka hasilnya aka seperti gambar berikut : 
+![gambar 5](https://user-images.githubusercontent.com/43957374/79584842-2558a580-80f9-11ea-8eed-2ba3391efe83.png)
 
+dari hasil tabulasi data yang tampilkan dalam bentuk diagram. dapat di ketahui bahwa hasil penjualan paling banyak ada di region : central dan hasil penjualan paling sedikit ada pada region : West
