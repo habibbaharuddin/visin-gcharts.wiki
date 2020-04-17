@@ -2,3 +2,6 @@ Langkah penting pertama selain instalasi frameworknya adalah instalasi google ch
 
 bawah ini merupakan proses instalasi google chart atau penambahan google chart pada codeigniter kita :
 
+![kshd](https://user-images.githubusercontent.com/43957374/79574182-fdae1100-80e9-11ea-8660-421c8cef7629.png)
+
+
