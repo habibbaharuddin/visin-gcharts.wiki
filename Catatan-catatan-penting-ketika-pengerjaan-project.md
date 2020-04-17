@@ -14,4 +14,4 @@ untuk menampilkan data tersebut dengan kode igniter maka perlu menambahkan kode 
 tampilan dari type data json 
 ![gambar 3](https://user-images.githubusercontent.com/43957374/79581661-f5a79e80-80f4-11ea-93f3-b83981295669.png)
 
-
+nah, untuk memmudahkan dalam pembuatan diagram / memvisualisasikan sebuah data maka data json perlu di konvert menjadi bentuk array []. cara untuk mengubah data json menjadi array adalah sebagai berikut 
